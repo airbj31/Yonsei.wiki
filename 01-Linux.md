@@ -1,9 +1,13 @@
-# File/Directory
+# Linux cheat sheet
+
+## File/Directory
 
 - [cp]() [mv]() [rm]()
 - [mkdir]() [rmdir]()
 
-# Managements
+## Piping and redirection
+
+## Managements
 
 - [useradd]
 - [
